@@ -83,18 +83,18 @@ const products = [
     freeDelivery: true,
     installment: true
 },
-{
-    id: 1005,
-    name: "Infinix Hot 60i (6GB-128GB)",
-    brand: "Infinix",
-    price: 58999,
-    description: "Infinix Hot 60i with 6GB RAM and 128GB storage.",
-    images: ["https://images.priceoye.pk/infinix-hot-60i-pakistan-priceoye-1r9tw.jpg"],
-    specs: { ram: "6GB", storage: "128GB" },
-    stock: 8,
-    freeDelivery: true,
-    installment: true
-},
+// {
+//     id: 1005,
+//     name: "Infinix Hot 60i (6GB-128GB)",
+//     brand: "Infinix",
+//     price: 58999,
+//     description: "Infinix Hot 60i with 6GB RAM and 128GB storage.",
+//     images: ["https://images.priceoye.pk/infinix-hot-60i-pakistan-priceoye-1r9tw.jpg"],
+//     specs: { ram: "6GB", storage: "128GB" },
+//     stock: 8,
+//     freeDelivery: true,
+//     installment: true
+// },
 {
     id: 1006,
     name: "Infinix Hot 70 (6GB-128GB)",
@@ -119,18 +119,18 @@ const products = [
     freeDelivery: true,
     installment: true
 },
-{
-    id: 1008,
-    name: "Infinix Hot 60 Pro Plus (8GB-256GB)",
-    brand: "Infinix",
-    price: 84999,
-    description: "Infinix Hot 60 Pro Plus with 8GB RAM and 256GB storage.",
-    images: ["https://images.priceoye.pk/infinix-hot-60-pro-plus-pakistan-priceoye-kerst-500x500.webp"],
-    specs: { ram: "8GB", storage: "256GB" },
-    stock: 8,
-    freeDelivery: true,
-    installment: true
-},
+// {
+//     id: 1008,
+//     name: "Infinix Hot 60 Pro Plus (8GB-256GB)",
+//     brand: "Infinix",
+//     price: 84999,
+//     description: "Infinix Hot 60 Pro Plus with 8GB RAM and 256GB storage.",
+//     images: ["https://images.priceoye.pk/infinix-hot-60-pro-plus-pakistan-priceoye-kerst-500x500.webp"],
+//     specs: { ram: "8GB", storage: "256GB" },
+//     stock: 8,
+//     freeDelivery: true,
+//     installment: true
+// },
 {
     id: 1009,
     name: "Infinix Note 60 Pro (8GB-256GB)",
@@ -167,18 +167,18 @@ const products = [
     freeDelivery: true,
     installment: true
 },
-{
-    id: 1012,
-    name: "Tecno Spark 40 Pro Plus (8GB-256GB)",
-    brand: "Tecno",
-    price: 84999,
-    description: "Tecno Spark 40 Pro Plus with 8GB RAM and 256GB storage.",
-    images: ["https://d13pvy8xd75yde.cloudfront.net/global/phones/spark-40-pro-%2B/assets/images-color-7-r-3-mo-1.jpg.webp"],
-    specs: { ram: "8GB", storage: "256GB" },
-    stock: 8,
-    freeDelivery: true,
-    installment: true
-},
+// {
+//     id: 1012,
+//     name: "Tecno Spark 40 Pro Plus (8GB-256GB)",
+//     brand: "Tecno",
+//     price: 84999,
+//     description: "Tecno Spark 40 Pro Plus with 8GB RAM and 256GB storage.",
+//     images: ["https://d13pvy8xd75yde.cloudfront.net/global/phones/spark-40-pro-%2B/assets/images-color-7-r-3-mo-1.jpg.webp"],
+//     specs: { ram: "8GB", storage: "256GB" },
+//     stock: 8,
+//     freeDelivery: true,
+//     installment: true
+// },
 {
     id: 1013,
     name: "Tecno Spark Go 3 (4GB-128GB)",
@@ -203,18 +203,18 @@ const products = [
     freeDelivery: true,
     installment: true
 },
-{
-    id: 1015,
-    name: "Tecno Spark 40 Pro (8GB-256GB)",
-    brand: "Tecno",
-    price: 73999,
-    description: "Tecno Spark 40 Pro with 8GB RAM and 256GB storage.",
-    images: ["https://d13pvy8xd75yde.cloudfront.net/global/phones/spark-40-pro/assets/images-color-6-r-3-mo-1.jpg.webp"],
-    specs: { ram: "8GB", storage: "256GB" },
-    stock: 8,
-    freeDelivery: true,
-    installment: true
-},
+// {
+//     id: 1015,
+//     name: "Tecno Spark 40 Pro (8GB-256GB)",
+//     brand: "Tecno",
+//     price: 73999,
+//     description: "Tecno Spark 40 Pro with 8GB RAM and 256GB storage.",
+//     images: ["https://d13pvy8xd75yde.cloudfront.net/global/phones/spark-40-pro/assets/images-color-6-r-3-mo-1.jpg.webp"],
+//     specs: { ram: "8GB", storage: "256GB" },
+//     stock: 8,
+//     freeDelivery: true,
+//     installment: true
+// },
 {
     id: 1016,
     name: "Tecno Camon 50 Pro (8GB-256GB)",
@@ -241,12 +241,12 @@ const products = [
 },
 {
     id: 1018,
-    name: "Tecno Camon 50 Ultra 5G (8GB-256GB)",
+    name: "Tecno Camon 50 Ultra 5G (12GB-256GB)",
     brand: "Tecno",
     price: 119999,
-    description: "Tecno Camon 50 Ultra 5G with 8GB RAM and 256GB storage.",
+    description: "Tecno Camon 50 Ultra 5G with 12GB RAM and 256GB storage.",
     images: ["https://d13pvy8xd75yde.cloudfront.net/camon/CN7C-%E6%99%A8%E9%9B%BE%E7%B4%AB.png"],
-    specs: { ram: "8GB", storage: "256GB" },
+    specs: { ram: "12GB", storage: "256GB" },
     stock: 8,
     freeDelivery: true,
     installment: true
@@ -299,18 +299,18 @@ const products = [
 //     freeDelivery: true,
 //     installment: true
 // },
-{
-    id: 1022,
-    name: "itel S26 Ultra (8GB-256GB)",
-    brand: "itel",
-    price: 61999,
-    description: "itel S26 Ultra with 8GB RAM and 256GB storage.",
-    images: ["https://alkayconcepts.com/wp-content/uploads/2025/10/6-2.jpg"],
-    specs: { ram: "8GB", storage: "256GB" },
-    stock: 8,
-    freeDelivery: true,
-    installment: true
-},
+// {
+//     id: 1022,
+//     name: "itel S26 Ultra (8GB-256GB)",
+//     brand: "itel",
+//     price: 61999,
+//     description: "itel S26 Ultra with 8GB RAM and 256GB storage.",
+//     images: ["https://alkayconcepts.com/wp-content/uploads/2025/10/6-2.jpg"],
+//     specs: { ram: "8GB", storage: "256GB" },
+//     stock: 8,
+//     freeDelivery: true,
+//     installment: true
+// },
 {
     id: 1023,
     name: "itel A50C (2GB-64GB)",
@@ -319,6 +319,18 @@ const products = [
     description: "itel A50C with 2GB RAM and 64GB storage.",
     images: ["https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/38/6650024/1.jpg?2504"],
     specs: { ram: "2GB", storage: "64GB" },
+    stock: 8,
+    freeDelivery: true,
+    installment: true
+},
+{
+    id: 10023,
+    name: "itel City 200s (4GB-128GB)",
+    brand: "itel",
+    price: 36999,
+    description: "itel City 200s with 4GB RAM and 128GB storage.",
+    images: ["https://www.whatmobile.com.pk/admin/images/itel/City%20200s/itel-City-A200s-Image-1.jpg"],
+    specs: { ram: "4GB", storage: "128GB", battery: "5200" },
     stock: 8,
     freeDelivery: true,
     installment: true
