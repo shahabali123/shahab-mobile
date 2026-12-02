@@ -504,6 +504,42 @@ const products = [
     installment: true
 },
 {
+    id: 10036,
+    name: "ZTE Nubia Neo 3 5G (8GB-256GB)",
+    brand: "ZTE Nubia",
+    price: 69999,
+    description: "ZTE Nubia Neo 3 5G with 8GB RAM and 256GB storage.",
+    images: ["https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-neo-3-5g/pc/3NEW.png"],
+    specs: { ram: "8GB", storage: "256GB", battery: "5000" },
+    stock: 8,
+    freeDelivery: true,
+    installment: true
+},
+{
+    id: 10037,
+    name: "ZTE Nubia Neo 5 max 5G (8GB-256GB)",
+    brand: "ZTE Nubia",
+    price: 99999,
+    description: "ZTE Nubia Neo 5 max 5G with 8GB RAM and 256GB storage.",
+    images: ["https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-neo-5-max/nubia%20Neo%205%20Max-front.png"],
+    specs: { ram: "8GB", storage: "256GB", battery: "7100" },
+    stock: 8,
+    freeDelivery: true,
+    installment: true
+},
+{
+    id: 10038,
+    name: "ZTE Nubia Neo 5 pro 5G (12GB-256GB)",
+    brand: "ZTE Nubia",
+    price: 119999,
+    description: "ZTE Nubia Neo 5 pro 5G with 12GB RAM and 256GB storage.",
+    images: ["https://www.nubia.com/content/dam/zte-devices/global/products/smartphones/nubia/nubia-neo-5-pro/nubia%20Neo%205%20Pro-front.png"],
+    specs: { ram: "12GB", storage: "256GB", battery: "6050" },
+    stock: 8,
+    freeDelivery: true,
+    installment: true
+},
+{
     id: 1037,
     name: "Oppo A6c (4GB-128GB)",
     brand: "Oppo",
