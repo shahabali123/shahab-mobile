@@ -13,9 +13,9 @@ const installmentConfig = {
 
     // Mahinay (months) k hisab se plans aur unka TOTAL markup rate (plan ki muddat k liye)
     plans: [
-        { months: 3, markup: 18 }, // 3 mahine k plan pe total 18% markup
-        { months: 6, markup: 36 },   // 6 mahine k plan pe total 36% markup
-        { months: 9, markup: 54 } // 9 mahine k plan pe total 54% markup
+        { months: 3, markup: 19.8 }, // 3 mahine k plan pe total 18% markup
+        { months: 6, markup: 39.6 },   // 6 mahine k plan pe total 36% markup
+        { months: 9, markup: 59.4 } // 9 mahine k plan pe total 54% markup
     ]
 };
 
